@@ -1202,7 +1202,6 @@ function addMeetingParticipant(raw) {
 const INTERNAL_TEAM = [
 { name: "אנדריי שירוב",         email: "andrey@vitalop.com" },
   { name: "אמנון עזוז",     email: "amnon@vitalop.com" },
-  { name: "גבי גולדפלד",    email: "gabi@vitalop.com" },
   { name: "כריס עלם",       email: "cris@vitalop.com" }
 ];
 
